@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Mont portolio</title>
+        <link
+            rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+
+        <link rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+            integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+            crossorigin="anonymous" referrerpolicy="no-referrer" />
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <!--Navigation-->
+        <nav class="navbar">
+            <a href="#home" class="logo">RS_Patrick'sDev</a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li>
+                    <button  id="theme-toggle" aria-label="Toggle theme">
+                        <i class="fas fa-sun"></i>
+                    </button>
+                </li>
+            </ul>
+            <div class="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h1>Développeur Web FullStack</h1>
+                <p>Je conçois, développe et déploie des applications web
+                    modernes et performantes pour accompagner votre succès
+                    numérique.</p>
+                <p class="highlight">Passionné par le code propre, le design UX
+                    intuitif et l'innovation digitale.</p>
+                <a href="#contact" class="cta-button">Discutons ensemble</a>
+            </div>
+            <div class="hero-image">
+                <img src="./images/patrick.png" alt="Profile" class="profile-image">
+            </div>
+        </section>
+
+        <!-- Skills sectioon -->
+        <section id="skills" class="skills">
+            <h2>Mes Compétences Techniques</h2>
+            <div class="skills-grid">
+                <div class="skills-card">
+                    <i class="fas fa-code"></i>
+                    <h3>Frontend</h3>
+                    <p>React, HTML, CSS, JavaScript, Responsive Design</p>
+                </div>
+                <div class="skills-card">
+                    <i class="fas fa-server"></i>
+                    <h3>Backend</h3>
+                    <p>PHP (Laravel), Node.js, Python, MySQL, PostgreSQL</p>
+                </div>
+                <div class="skills-card">
+                    <i class="fas fa-paint-brush"></i>
+                    <h3>UI/UX</h3>
+                    <p>Figma, Adobe XD, Prototypage, Tests utilisateurs</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects section -->
+        <section id="projects" class="projects">
+            <h2>Mes Réalisations</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <img src="./images/images3.jpeg" alt="Reservation Project">
+                    <h3>Flight Reservation App</h3>
+                    <p>Une application de gestion de réservations de vols
+                        développée en React et Laravel.</p>
+                    <a href="https://github.com/votre-repo/project1"
+                        target="_blank">Voir le code</a>
+                </div>
+                <div class="project-card">
+                    <img src="./images/img.jpg" alt="Portfolio Project">
+                    <h3>Portfolio Dynamique</h3>
+                    <p>Un portfolio moderne, responsive et animé avec React pour
+                        une expérience fluide.</p>
+                    <a
+                        href="https://github.com/Ainapatrick/portfolio_razafimandimby.git"
+                        target="_blank">Voir le code</a>
+                </div>
+                <div class="project-card">
+                    <img src="./images/Sans.jpeg".png" alt="Blog Project">
+                    <h3>Application Blog</h3>
+                    <p>Un système de publication d’articles avec Node.js et
+                        MongoDB, sécurisé et évolutif.</p>
+                    <a href="https://github.com/votre-repo/project3"
+                        target="_blank">Voir le code</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact section -->
+        <section id="contact" class="contact">
+            <h2>Contactez-moi</h2>
+            <p>N'hésitez pas à me contacter pour discuter de votre projet ou
+                d'une éventuelle collaboration.</p>
+            <div class="contact-container">
+                <!-- form on the left -->
+                <form class="contact-form">
+                    <input type="text" name="name" placeholder="Votre nom"
+                        required>
+                    <input type="email" name="email" placeholder="Votre email"
+                        required>
+                    <textarea name="message" rows="5"
+                        placeholder="Votre message" required></textarea>
+                    <button type="submit">Envoyer</button>
+                </form>
+                <!-- info on the right -->
+                <div class="contact-info">
+                    <h3>Mes Coordonnées</h3>
+                    <div class="info-item"><i
+                            class="fas fa-envelope"></i>rsolofoniainapatrick4@gmail.com</div>
+                    <div class="info-item"><i class="fas fa-phone"></i> +261 34
+                        69 673 23</div>
+                    <div class="info-item"><i
+                            class="fas fa-map-marker-alt"></i>Antananarivo,
+                        Madagascar</div>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.linkedin.com/in/razafimandimby-patrick-0272bb22a/"><i class="fab fa-linkedin"></i></a>
+                        <a href="https://github.com/Ainapatrick"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- footer -->
+        <footer>
+            <p>&copy; 2025 Solofoniaina Patrick - Tous droits réservés </p>
+            <!--div class="socials-links">
+                <a href="#"><i class="fab fa-github"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-whatsapp"></i></a>
+                <a href="#"><i class="fab fa-facebook"></i></a>
+            </div-->
+        </footer>
+
+        <!-- Link to JS file-->
+        <script src="script.js" defer></script>
+    </body>
+</html>
